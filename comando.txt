@@ -1,0 +1,1 @@
+pyinstaller --onefile --add-data "geckodriver:." --add-data "Myfile-decrypted.xlsx:." main.py 
